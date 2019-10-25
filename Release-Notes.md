@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.0.2
-Initial release of the Testing App
+Second release of the Testing App
 
 # v0.0.1
 Initial release of the Testing App
