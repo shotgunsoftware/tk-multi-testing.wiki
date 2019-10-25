@@ -1,0 +1,1 @@
+The Testing App provides a repository to run tests against when deploying to the AppStore.
